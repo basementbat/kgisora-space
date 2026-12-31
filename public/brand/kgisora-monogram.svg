@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="164" height="164" viewBox="0 0 164 164" role="img" aria-label="Kgisora — K">
+<rect width="164" height="164" rx="5" fill="#EDF5FA"/>
+<path d="M22 6H142a16 16 0 0 0 16 16V142a16 16 0 0 0 -16 16H22a16 16 0 0 0 -16 -16V22A16 16 0 0 0 22 6Z" stroke="#16283F" stroke-width="3.6" fill="none"/>
+<g transform="translate(33 30) scale(1)">
+<path fill="#B44E42" d="M0 0H45V4C34 5 32 6 32 16V54L70 14C77 6 72 5 63 4V0H99V4Q88 5 79 14L51 43C68 67 79 95 99 101L98 105C73 105 63 95 38 56L32 62V84C32 94 34 95 45 96V100H0V96C11 95 13 94 13 84V16C13 6 11 5 0 4Z"/>
+<path fill="#397358" d="M83 28Q86 43 101 46Q86 49 83 64Q80 49 65 46Q80 43 83 28Z"/>
+</g>
+</svg>

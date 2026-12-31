@@ -1,0 +1,26 @@
+[
+  {
+    "id": "campus",
+    "name": "学莘"
+  },
+  {
+    "id": "future",
+    "name": "初音"
+  },
+  {
+    "id": "language",
+    "name": "言语"
+  },
+  {
+    "id": "poetry",
+    "name": "诗迹"
+  },
+  {
+    "id": "notes",
+    "name": "随笔"
+  },
+  {
+    "id": "tech",
+    "name": "术学"
+  }
+]

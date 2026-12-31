@@ -1,0 +1,8 @@
+node_modules/
+backups/
+site/
+*.tmp
+
+.astro/
+public/math/
+

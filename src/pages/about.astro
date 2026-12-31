@@ -1,0 +1,9 @@
+---
+import Base from '../layouts/Base.astro'
+import Reading from '../components/Reading'
+import {library} from '../markdown/library'
+const {site,about}=library()
+---
+<Base site={site} page="about" title={site.aboutTitle} math={about.includes('$')}>
+  <Reading site={site} body={about}/>
+</Base>

@@ -1,0 +1,11 @@
+---
+import Base from '../layouts/Base.astro'
+import {Hero} from '../components/Shell'
+import Listing from '../components/Listing'
+import {library} from '../markdown/library'
+const {site,posts,categories}=library()
+---
+<Base site={site} page="index">
+  <Hero site={site}/>
+  <Listing site={site} posts={posts} categories={categories}/>
+</Base>

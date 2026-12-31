@@ -1,0 +1,27 @@
+---
+import {Header,Footer} from '../components/Shell'
+import type {Site} from '../markdown/library'
+interface Props {site:Site; page:string; title?:string; math?:boolean}
+const {site,page,title,math}=Astro.props
+---
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width,initial-scale=1"/>
+    <title>{title ? title+' · '+site.name : site.name}</title>
+    <meta name="description" content={site.description}/>
+    <link rel="icon" href="brand/favicon.ico"/>
+    <link rel="icon" type="image/svg+xml" href="brand/favicon.svg"/>
+    <link rel="alternate" type="application/rss+xml" title={site.rss} href="feed.xml"/>
+    {math&&<link rel="stylesheet" href="math/katex.min.css"/>}
+    <link rel="stylesheet" href="styles.css"/>
+    <script is:inline defer src="search-data.js"></script>
+    <script is:inline defer src="site.js"></script>
+  </head>
+  <body id="top">
+    <Header site={site} page={page}/>
+    <main id="main"><slot/></main>
+    <Footer site={site}/>
+  </body>
+</html>
