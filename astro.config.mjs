@@ -4,7 +4,6 @@ import path from 'node:path'
 
 export default defineConfig({
   output:'static',
-  outDir:'./site',
   build:{format:'file'},
   devToolbar:{enabled:false},
   integrations:[react()],

@@ -4,7 +4,7 @@ import {createHash} from 'node:crypto'
 import {execFileSync} from 'node:child_process'
 import {articles,content,root,read,scan,serialize,splitMarkdown,validate} from '../src/markdown/library.ts'
 
-export const output=path.join(root,'site')
+export const output=path.join(root,'dist')
 const revision=data=>createHash('sha256').update(JSON.stringify(data)).digest('hex')
 export function snapshot(){
   const {data}=scan()
