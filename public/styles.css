@@ -131,6 +131,14 @@ footer,.mast{background:#f0f6f8 url(cloud.svg);border-top:1px solid var(--line)}
 .siblings a:last-child{text-align:right}
 .siblings small{display:block;font:15px var(--sans);color:var(--jade);margin-bottom:8px}
 .about{padding-bottom:85px}
+.friends{width:min(88%,800px);margin:clamp(32px,5vw,72px) auto}
+.friend{display:grid;grid-template-columns:clamp(56px,10vw,84px) 1fr auto;align-items:center;gap:clamp(14px,3vw,30px);padding:26px 0;border-block:1px solid var(--line)}
+.friend img{border-radius:50%;aspect-ratio:1;object-fit:cover}
+.friend h2{font:clamp(24px,3vw,32px)/1.25 var(--latin)}
+.friend p{font:clamp(16px,2vw,19px)/1.7 var(--body);color:var(--text);margin:6px 0}
+.friend span{font:17px var(--latin);letter-spacing:1px;color:var(--jade)}
+.friend .arrow{transform:rotate(-45deg);color:var(--jade)}
+.friend:hover .arrow{translate:3px -3px}
 dialog{width:min(90%,680px);border:1px solid var(--line);color:var(--ink);padding:0;box-shadow:0 16px 80px #13284020;margin:13vh auto auto}
 dialog::backdrop{background:#152c4459;backdrop-filter:blur(3px)}
 body:has(dialog[open]){overflow:hidden}

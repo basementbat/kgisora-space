@@ -2,7 +2,7 @@
 slug: her
 title: 一段机械的心律，两个灵魂的共鸣
 date: 2026-12-18
-category: future
+category: notes
 subtitle: ——从电影《她》看孤独者向命运的抗争
 poem: false
 draft: false

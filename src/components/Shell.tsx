@@ -8,7 +8,7 @@ function Lens(){
 export function Star(){return <i className="star" aria-hidden="true"/>}
 type Props={site:Site}
 export function Header({site:s,page}:Props & {page:string}){
-  const links=[['index',s.home],['archive',s.archive],['about',s.about]]
+  const links=[['index',s.home],['archive',s.archive],['about',s.about],['friends',s.friends]]
   return <>
     <a className="skip" href="#main">{s.skip}</a>
     <header><div className="bar">

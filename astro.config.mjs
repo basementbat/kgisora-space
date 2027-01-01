@@ -16,7 +16,7 @@ export default defineConfig({
         if(dirs.some(d=>file.replaceAll('\\','/').startsWith(d))) server.ws.send({type:'full-reload'})
       })
       server.middlewares.use((req,_res,next)=>{
-        req.url=req.url?.replace(/^\/index\.html(?=\?|$)/,'/').replace(/^\/(archive|about|post-[a-z0-9-]+)\.html(?=\?|$)/,'/$1')
+        req.url=req.url?.replace(/^\/index\.html(?=\?|$)/,'/').replace(/^\/(archive|about|friends|post-[a-z0-9-]+)\.html(?=\?|$)/,'/$1')
         next()
       })
     }

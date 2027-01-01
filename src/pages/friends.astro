@@ -1,0 +1,20 @@
+---
+import Base from '../layouts/Base.astro'
+import {Arrow, Star} from '../components/Shell'
+import {library} from '../markdown/library'
+const {site}=library()
+---
+<Base site={site} page="friends" title={site.friends}>
+  <div class="mast"><h1>{site.friends}</h1><Star/></div>
+  <div class="friends">
+    <a class="friend" href="https://m42.mom/" target="_blank" rel="noopener noreferrer">
+      <img src="m42.jpg" width="84" height="84" alt=""/>
+      <div>
+        <h2 lang="en">M42's blog</h2>
+        <p>在这里读 M42 的文章，也能看看他的设备是否在线。</p>
+        <span>m42.mom</span>
+      </div>
+      <Arrow/>
+    </a>
+  </div>
+</Base>
